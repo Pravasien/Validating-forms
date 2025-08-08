@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Validation in Java Script</title>
+</head>
+<body>
+    <form name="my_form"onsubmit="validateForm()">
+        name: <input type="text" name ="fname">
+        <input type="submit" value="submit">
+        <p id="error-message"></p>
+    </form>
+    <script>
+        function validateForm(){
+            var validation_check=document.forms["my_form"]["fname"].value;
+            if(validation_check== ""){
+            window.alert("Please enter a name");
+        return false;
+            } else {
+                document.getElementById("error-message").innerHTML="Validated Succesfully";
+            }
+            
+        }
+    </script>
+</body>
+</html>
